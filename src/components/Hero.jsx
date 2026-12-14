@@ -15,12 +15,16 @@ export default function Hero() {
     active: pathname === "/nation-building"
   }];
   return <SectionBoundary name="Hero"><section id="home" className="relative overflow-hidden bg-white">
-      {/* Hero background image scaled smoothly in place */}
-      <img src={HeroBg} alt={cms("f13")} className="pointer-events-none absolute bottom-0 right-0 h-[85%] w-auto max-w-none object-contain object-right-bottom opacity-20 sm:inset-y-0 sm:h-full sm:opacity-100" />
+      {/* Subtle inline background on phone (< 768px) */}
+      <img src={HeroBg} alt="" aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 h-full w-auto max-w-none object-contain object-right-bottom opacity-20 md:hidden" />
+      {/* Crisp right-column hero image on tablet (768px-1023px) and full-height hero image on desktop (1024px+) */}
+      <div className="pointer-events-none absolute inset-y-0 left-[48%] right-0 hidden overflow-hidden md:block lg:left-0">
+        <img src={HeroBg} alt={cms("f13")} className="h-full w-full object-cover object-[78%_bottom] lg:ml-auto lg:w-auto lg:max-w-none lg:object-contain lg:object-right-bottom" />
+      </div>
 
-      <div className="page-wrap relative z-10 min-h-[360px] sm:min-h-[340px] md:min-h-[420px] lg:min-h-[500px] xl:min-h-[580px]">
+      <div className="page-wrap relative z-10 md:min-h-[440px] lg:min-h-[490px] xl:min-h-[540px]">
         {/* Text content */}
-        <div className="flex min-h-[360px] max-w-full flex-col justify-center py-8 sm:min-h-[340px] sm:max-w-[50%] sm:py-10 md:min-h-[420px] md:max-w-[48%] lg:min-h-[500px] lg:py-12 xl:min-h-[580px] xl:max-w-[50%] xl:py-14">
+        <div className="flex max-w-full flex-col justify-center py-8 sm:py-10 md:min-h-[440px] md:max-w-[46%] lg:min-h-[490px] lg:max-w-[46%] lg:py-12 xl:min-h-[540px] xl:max-w-[48%] xl:py-14">
           <div className="max-w-[650px]">
             {/* Hindi heading */}
             <h1 className="font-hindi text-[28px] font-black leading-[1.18] tracking-[-0.025em] text-black  sm:text-[34px] lg:text-[40px] xl:text-[42px]">
