@@ -4,6 +4,7 @@ import { useState } from "react";
 import PageHero from "../components/PageHero";
 export default function UpDevelopmentPage() {
   const cms = useSection("Updevelopmentpage");
+  const heroBanner = cms("f2");
   const medical1 = cms("f1");
   const caseStudies = [{
     title: cms("f5"),
@@ -57,7 +58,7 @@ export default function UpDevelopmentPage() {
     setSlideIndex(i => Math.min(category.slides.length - 1, i + 1));
   }
   return <SectionBoundary name="Updevelopmentpage"><>
-      <PageHero title={cms("f25")} image={medical1} />
+      <PageHero title={cms("f25")} image={heroBanner} />
 
       {/* Intro */}
       <section className="mx-auto max-w-6xl px-6 py-12">

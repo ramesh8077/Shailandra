@@ -4,7 +4,6 @@
       "kind": "page",
       "source": "src/components/ContactInsights.jsx",
       "fields": {
-     
         "f1": {
           "label": "insights · videoId: hwM3ahuLfx0",
           "type": "videoId",
@@ -35,7 +34,6 @@
           "type": "videoId",
           "value": "4LjDu5481PA"
         },
-
         "f32": {
           "label": "insights · videoId: ms8W8Foymzo",
           "type": "videoId",
@@ -51,8 +49,6 @@
           "type": "videoId",
           "value": "ms8W8Foymzo"
         },
-
-
         "f4": {
           "label": "insights · title: How to Build Your Career?",
           "type": "text",
@@ -212,12 +208,12 @@
         "f6": {
           "label": "Image: VisionYouthImg",
           "type": "image",
-          "value": "src/assets/Home-Images/vision-youth.png"
+          "value": "src/assets/SB Wesite images/Home Page/MyVision.png"
         },
         "f7": {
           "label": "Image: PublicPolicyImg",
           "type": "image",
-          "value": "src/assets/Home-Images/public-policy.png"
+          "value": "src/assets/SB Wesite images/Home Page/ThoughtLeadership.png"
         },
         "f8": {
           "label": "media · name: ZEE News",
@@ -285,7 +281,6 @@
       "kind": "settings",
       "source": "src/components/Footer.jsx",
       "fields": {
-       
         "f2": {
           "label": "navItems · path: /",
           "type": "link",
@@ -461,7 +456,7 @@
         "f1": {
           "label": "Image: HeroBg",
           "type": "image",
-          "value": "src/assets/Home-Images/herobg.png"
+          "value": "src/assets/SB Wesite images/Home Page/MainCover.png"
         },
         "f2": {
           "label": "Image: ShalinderImg",
@@ -508,7 +503,6 @@
           "type": "text",
           "value": "भविष्य का संकल्प।"
         },
-      
         "f12": {
           "label": "Text: I believe every experience offers a lesson, and every meaningful conversation brings a fresh perspective.",
           "type": "text",
@@ -546,22 +540,22 @@
         "f1": {
           "label": "Image: Img1",
           "type": "image",
-          "value": "src/assets/Home-Images/image 7.png"
+          "value": "src/assets/SB Wesite images/Home Page/Education.png"
         },
         "f2": {
           "label": "Image: Img2",
           "type": "image",
-          "value": "src/assets/Home-Images/Container.png"
+          "value": "src/assets/SB Wesite images/Home Page/Sewa.png"
         },
         "f3": {
           "label": "Image: Img3",
           "type": "image",
-          "value": "src/assets/Home-Images/Container2.png"
+          "value": "src/assets/SB Wesite images/Home Page/NationBuilding.png"
         },
         "f4": {
           "label": "Image: Img4",
           "type": "image",
-          "value": "src/assets/Home-Images/Frame 79.png"
+          "value": "src/assets/SB Wesite images/Home Page/Sports.png"
         },
         "f5": {
           "label": "cards · title: शिक्षा – Education",
@@ -834,7 +828,7 @@
         "f1": {
           "label": "Image: YouthImg",
           "type": "image",
-          "value": "src/assets/Home-Images/YouthImg.jpeg"
+          "value": "src/assets/SB Wesite images/Home Page/YouthConnect.png"
         },
         "f2": {
           "label": "questions · q: You've established several educational institutions and ventured into healthcare",
@@ -920,7 +914,7 @@
         "f1": {
           "label": "Image: seasonImage",
           "type": "image",
-          "value": "src/assets/WebImages/Season 1 has 28 episodes.jpg"
+          "value": "src/assets/SB Wesite images/CoffeePeCharcha/SeasonOne.png"
         },
         "f8": {
           "label": "hosts · role: THE SKEPTIC",
@@ -1076,6 +1070,11 @@
           "label": "button: Send Message",
           "type": "text",
           "value": "Send message"
+        },
+        "f2": {
+          "label": "Image: heroBanner",
+          "type": "image",
+          "value": "src/assets/SB Wesite images/CoffeePeCharcha/Banner.png"
         }
       }
     },
@@ -1212,12 +1211,12 @@
         "f1": {
           "label": "Image: heroImage",
           "type": "image",
-          "value": "src/assets/WebImages/Established Pratap University,.jpg"
+          "value": "src/assets/SB Wesite images/Educationist/Banner.png"
         },
         "f2": {
           "label": "Image: policyImage",
           "type": "image",
-          "value": "src/assets/WebImages/Governance & Institution-Building.jpg"
+          "value": "src/assets/SB Wesite images/Educationist/WhatChanged.png"
         },
         "f7": {
           "label": "faqs: You've spent nearly three decades in education. What is the biggest change you'v",
@@ -1432,37 +1431,37 @@
         "f1": {
           "label": "Image: HeroImg",
           "type": "image",
-          "value": "public/Journery-Images/image 93.png"
+          "value": "src/assets/SB Wesite images/Journey/Banner.png"
         },
         "f2": {
           "label": "Image: TimelineImg",
           "type": "image",
-          "value": "public/Journery-Images/image 94.png"
+          "value": "src/assets/SB Wesite images/Journey/TheTimeline.png"
         },
         "f3": {
           "label": "Image: BeliefOne",
           "type": "image",
-          "value": "public/Journery-Images/image 95.png"
+          "value": "src/assets/SB Wesite images/Journey/WhatIbelieve_01.png"
         },
         "f4": {
           "label": "Image: BeliefTwo",
           "type": "image",
-          "value": "public/Journery-Images/image 96.png"
+          "value": "src/assets/SB Wesite images/Journey/WhatIbelieve_02.png"
         },
         "f5": {
           "label": "Image: BeliefThree",
           "type": "image",
-          "value": "public/Journery-Images/image 97.png"
+          "value": "src/assets/SB Wesite images/Journey/WhatIbelieve_03.png"
         },
         "f6": {
           "label": "Image: BeliefFour",
           "type": "image",
-          "value": "public/Journery-Images/image 98.png"
+          "value": "src/assets/SB Wesite images/Journey/WhatIbelieve_04.png"
         },
         "f7": {
           "label": "Image: BeliefFive",
           "type": "image",
-          "value": "public/Journery-Images/Rectangle 34.png"
+          "value": "src/assets/SB Wesite images/Journey/WhatIbelieve_05.png"
         },
         "f8": {
           "label": "beliefs · label: Character before career",
@@ -1598,47 +1597,47 @@
         "f1": {
           "label": "Image: heroBanner",
           "type": "image",
-          "value": "src/assets/Home-Images/herobg.png"
+          "value": "src/assets/SB Wesite images/Media Center/Banner.png"
         },
         "f2": {
           "label": "Image: factFounded",
           "type": "image",
-          "value": "src/assets/WebImages/Founded.jpg"
+          "value": "src/assets/SB Wesite images/Media Center/Founded.png"
         },
         "f3": {
           "label": "Image: factInstitutions",
           "type": "image",
-          "value": "src/assets/WebImages/~12 institutions.jpg"
+          "value": "src/assets/SB Wesite images/Media Center/Institutions.png"
         },
         "f4": {
           "label": "Image: factSchools",
           "type": "image",
-          "value": "src/assets/WebImages/5 Pratap.jpg"
+          "value": "src/assets/SB Wesite images/Media Center/5PratapInternational.png"
         },
         "f5": {
           "label": "Image: factUniversity",
           "type": "image",
-          "value": "src/assets/WebImages/Established Pratap University,.jpg"
+          "value": "src/assets/SB Wesite images/Media Center/EstablishedPratapUniversity.png"
         },
         "f6": {
           "label": "Image: factHospital",
           "type": "image",
-          "value": "src/assets/WebImages/Maharana Pratap Hospital.jpg"
+          "value": "src/assets/SB Wesite images/Media Center/MaharanaPratapHospital.png"
         },
         "f7": {
           "label": "Image: factSports",
           "type": "image",
-          "value": "src/assets/WebImages/Owner, Chetak Sports Pvt. Ltd..jpg"
+          "value": "src/assets/SB Wesite images/Media Center/OwnerChetak.png"
         },
         "f8": {
           "label": "Image: factRecognitions",
           "type": "image",
-          "value": "src/assets/WebImages/Recognitions_.jpg"
+          "value": "src/assets/SB Wesite images/Media Center/Recognitions.png"
         },
         "f9": {
           "label": "Image: quoteBooksImage",
           "type": "image",
-          "value": "src/assets/WebImages/Letters to Young India.jpg"
+          "value": "src/assets/SB Wesite images/Media Center/MyThoughts.png"
         },
         "f10": {
           "label": "Image: bioPhoto",
@@ -1921,9 +1920,9 @@
           "value": "Don't just prepare students for jobs. Prepare them to create jobs."
         },
         "f66": {
-          "label": "Image description: Letters to Young India",
+          "label": "Image description: Shailendra Bhadauria",
           "type": "text",
-          "value": "Letters to Young India"
+          "value": "Shailendra Bhadauria"
         },
         "f67": {
           "label": "Heading: Explore Topics",
@@ -1971,12 +1970,12 @@
         "f1": {
           "label": "Image: policyMeetsPeopleImage",
           "type": "image",
-          "value": "src/assets/WebImages/Where Policy Meets People.jpg"
+          "value": "src/assets/SB Wesite images/Nation building/WherePolicy.png"
         },
         "f2": {
           "label": "Image: viksitBharatImage",
           "type": "image",
-          "value": "src/assets/WebImages/Viksit Bharat 2047 — The Bigger Picture.jpg"
+          "value": "src/assets/SB Wesite images/Nation building/BiggerPicture.png"
         },
         "f11": {
           "label": "faqs: What does nation building mean to you beyond government policies and national pr",
@@ -2114,6 +2113,11 @@
           "type": "text",
           "value": "I believe our young people should be active participants in shaping India's future, not simply beneficiaries of its progress. We need to encourage them to think independently, develop practical skills, explore entrepreneurship, and take responsibility for the communities around them. If we give young Indians the right opportunities and confidence today, they can become the innovators, leaders, and changemakers of tomorrow.",
           "hiValue": ""
+        },
+        "f3": {
+          "label": "Image: heroBanner",
+          "type": "image",
+          "value": "src/assets/SB Wesite images/Nation building/Banner.png"
         }
       }
     },
@@ -2124,27 +2128,27 @@
         "f1": {
           "label": "Image: school",
           "type": "image",
-          "value": "src/assets/WebImages/school.jpg"
+          "value": "src/assets/SB Wesite images/Sewa/School.png"
         },
         "f2": {
           "label": "Image: university",
           "type": "image",
-          "value": "src/assets/WebImages/University.jpg"
+          "value": "src/assets/SB Wesite images/Sewa/University.png"
         },
         "f3": {
           "label": "Image: mentor",
           "type": "image",
-          "value": "src/assets/WebImages/Mentor.jpg"
+          "value": "src/assets/SB Wesite images/Sewa/Mentor.png"
         },
         "f4": {
           "label": "Image: SupportImg",
           "type": "image",
-          "value": "src/assets/WebImages/Support-Goes.jpg"
+          "value": "src/assets/SB Wesite images/Sewa/WhereTheSupport.png"
         },
         "f5": {
           "label": "Image: classroomImage",
           "type": "image",
-          "value": "src/assets/WebImages/Classroom.jpg"
+          "value": "src/assets/SB Wesite images/Sewa/Entrepreneurship.png"
         },
         "f6": {
           "label": "circleSteps · label: School",
@@ -2235,6 +2239,11 @@
           "label": "Image description: Where scholarship support goes",
           "type": "text",
           "value": "Where scholarship support goes"
+        },
+        "f24": {
+          "label": "Image: heroBanner",
+          "type": "image",
+          "value": "src/assets/SB Wesite images/Sewa/Banner.png"
         }
       }
     },
@@ -2245,27 +2254,27 @@
         "f1": {
           "label": "Image: whyCricketImage",
           "type": "image",
-          "value": "src/assets/WebImages/Whycricket.jpg"
+          "value": "src/assets/SB Wesite images/Sports/WhyUttarakhand.png"
         },
         "f2": {
           "label": "Image: scholarshipsImage",
           "type": "image",
-          "value": "src/assets/WebImages/Scholarships.jpg"
+          "value": "src/assets/SB Wesite images/Sports/SportsEducation.png"
         },
         "f3": {
           "label": "Image: Sports",
           "type": "image",
-          "value": "src/assets/WebImages/Sports.jpg"
+          "value": "src/assets/SB Wesite images/Sports/UniversitySports.png"
         },
         "f4": {
           "label": "Image: Address",
           "type": "image",
-          "value": "src/assets/WebImages/Address.jpg"
+          "value": "src/assets/SB Wesite images/Sports/TalentDoesNot.png"
         },
         "f5": {
           "label": "Image: Franchise",
           "type": "image",
-          "value": "src/assets/WebImages/Franchise.jpg"
+          "value": "src/assets/SB Wesite images/Sports/FromCampus.png"
         },
         "f6": {
           "label": "Heading: SPORTS",
@@ -2321,6 +2330,11 @@
           "label": "SportCard: We're actively building the pipeline between our education institutions and",
           "type": "text",
           "value": "We're actively building the pipeline between our education institutions and Chetak Sports the ambition is a student at Pratap University or one of our schools eventually training with or playing for the Dehradun Warriors. That pipeline is still young, and I'd rather be honest about that than overstate where it is today. What I can say is that it's a deliberate goal, not an afterthought."
+        },
+        "f17": {
+          "label": "Image: heroBanner",
+          "type": "image",
+          "value": "src/assets/SB Wesite images/Sports/Banner.png"
         }
       }
     },
@@ -2331,12 +2345,12 @@
         "f1": {
           "label": "Image: heroImage",
           "type": "image",
-          "value": "src/assets/Home-Images/herobg.png"
+          "value": "src/assets/SB Wesite images/Thought leadership/Banner.png"
         },
         "f7": {
           "label": "Image: lettersImage",
           "type": "image",
-          "value": "src/assets/WebImages/Letters to Young India.jpg"
+          "value": "src/assets/SB Wesite images/Thought leadership/MyThoughts.png"
         },
         "f8": {
           "label": "themes · title: Education & Skills",
@@ -2474,7 +2488,7 @@
         "f1": {
           "label": "Image: medical1",
           "type": "image",
-          "value": "src/assets/WebImages/Medical.jpg"
+          "value": "src/assets/SB Wesite images/UP Development/MedicalEducationExpansion.png"
         },
         "f5": {
           "label": "caseStudies · title: Medical Education Expansion",
@@ -2667,6 +2681,11 @@
           "type": "text",
           "value": "Not every young person wants to follow the same academic or professional path, and I believe our education system should respect that. Vocational education provides opportunities to develop practical, industry-relevant skills and pursue meaningful careers. I would like to see stronger connections between training institutes and employers so that students can translate their learning into employment, entrepreneurship, or further professional growth.",
           "hiValue": ""
+        },
+        "f2": {
+          "label": "Image: heroBanner",
+          "type": "image",
+          "value": "src/assets/SB Wesite images/UP Development/Banner.png"
         }
       }
     },
@@ -2677,27 +2696,27 @@
         "f1": {
           "label": "Image: heroImage",
           "type": "image",
-          "value": "src/assets/WebImages/Viksit Bharat 2047 — The Bigger Picture.jpg"
+          "value": "src/assets/SB Wesite images/Vision 2047/Banner.png"
         },
         "f2": {
           "label": "Image: skillImage",
           "type": "image",
-          "value": "src/assets/WebImages/Skills & Employability.jpg"
+          "value": "src/assets/SB Wesite images/Vision 2047/Skill.png"
         },
         "f3": {
           "label": "Image: educationImage",
           "type": "image",
-          "value": "src/assets/WebImages/Classroom.jpg"
+          "value": "src/assets/SB Wesite images/Vision 2047/Education.png"
         },
         "f4": {
           "label": "Image: accountabilityImage",
           "type": "image",
-          "value": "src/assets/WebImages/Governance & Institution-Building.jpg"
+          "value": "src/assets/SB Wesite images/Vision 2047/Accountability.png"
         },
         "f5": {
           "label": "Image: questionImage",
           "type": "image",
-          "value": "src/assets/WebImages/Youth & Digital Literacy.jpg"
+          "value": "src/assets/SB Wesite images/Vision 2047/TheRight.png"
         },
         "f6": {
           "label": "fourAsks · hindi: हुनर",
@@ -2952,7 +2971,59 @@
     "src/assets/WebImages/Medical.jpg": "src/assets/WebImages/Medical.jpg",
     "src/assets/Home-Images/blog1.png": "src/assets/Home-Images/blog1.png",
     "src/assets/Home-Images/blog2.png": "src/assets/Home-Images/blog2.png",
-    "src/assets/Home-Images/blog3.png": "src/assets/Home-Images/blog3.png"
+    "src/assets/Home-Images/blog3.png": "src/assets/Home-Images/blog3.png",
+    "src/assets/SB Wesite images/Home Page/MyVision.png": "src/assets/SB Wesite images/Home Page/MyVision.png",
+    "src/assets/SB Wesite images/Home Page/ThoughtLeadership.png": "src/assets/SB Wesite images/Home Page/ThoughtLeadership.png",
+    "src/assets/SB Wesite images/Home Page/MainCover.png": "src/assets/SB Wesite images/Home Page/MainCover.png",
+    "src/assets/SB Wesite images/Home Page/Education.png": "src/assets/SB Wesite images/Home Page/Education.png",
+    "src/assets/SB Wesite images/Home Page/Sewa.png": "src/assets/SB Wesite images/Home Page/Sewa.png",
+    "src/assets/SB Wesite images/Home Page/NationBuilding.png": "src/assets/SB Wesite images/Home Page/NationBuilding.png",
+    "src/assets/SB Wesite images/Home Page/Sports.png": "src/assets/SB Wesite images/Home Page/Sports.png",
+    "src/assets/SB Wesite images/Home Page/YouthConnect.png": "src/assets/SB Wesite images/Home Page/YouthConnect.png",
+    "src/assets/SB Wesite images/CoffeePeCharcha/SeasonOne.png": "src/assets/SB Wesite images/CoffeePeCharcha/SeasonOne.png",
+    "src/assets/SB Wesite images/CoffeePeCharcha/Banner.png": "src/assets/SB Wesite images/CoffeePeCharcha/Banner.png",
+    "src/assets/SB Wesite images/Educationist/Banner.png": "src/assets/SB Wesite images/Educationist/Banner.png",
+    "src/assets/SB Wesite images/Educationist/WhatChanged.png": "src/assets/SB Wesite images/Educationist/WhatChanged.png",
+    "src/assets/SB Wesite images/Journey/Banner.png": "src/assets/SB Wesite images/Journey/Banner.png",
+    "src/assets/SB Wesite images/Journey/TheTimeline.png": "src/assets/SB Wesite images/Journey/TheTimeline.png",
+    "src/assets/SB Wesite images/Journey/WhatIbelieve_01.png": "src/assets/SB Wesite images/Journey/WhatIbelieve_01.png",
+    "src/assets/SB Wesite images/Journey/WhatIbelieve_02.png": "src/assets/SB Wesite images/Journey/WhatIbelieve_02.png",
+    "src/assets/SB Wesite images/Journey/WhatIbelieve_03.png": "src/assets/SB Wesite images/Journey/WhatIbelieve_03.png",
+    "src/assets/SB Wesite images/Journey/WhatIbelieve_04.png": "src/assets/SB Wesite images/Journey/WhatIbelieve_04.png",
+    "src/assets/SB Wesite images/Journey/WhatIbelieve_05.png": "src/assets/SB Wesite images/Journey/WhatIbelieve_05.png",
+    "src/assets/SB Wesite images/Media Center/Banner.png": "src/assets/SB Wesite images/Media Center/Banner.png",
+    "src/assets/SB Wesite images/Media Center/Founded.png": "src/assets/SB Wesite images/Media Center/Founded.png",
+    "src/assets/SB Wesite images/Media Center/Institutions.png": "src/assets/SB Wesite images/Media Center/Institutions.png",
+    "src/assets/SB Wesite images/Media Center/5PratapInternational.png": "src/assets/SB Wesite images/Media Center/5PratapInternational.png",
+    "src/assets/SB Wesite images/Media Center/EstablishedPratapUniversity.png": "src/assets/SB Wesite images/Media Center/EstablishedPratapUniversity.png",
+    "src/assets/SB Wesite images/Media Center/MaharanaPratapHospital.png": "src/assets/SB Wesite images/Media Center/MaharanaPratapHospital.png",
+    "src/assets/SB Wesite images/Media Center/OwnerChetak.png": "src/assets/SB Wesite images/Media Center/OwnerChetak.png",
+    "src/assets/SB Wesite images/Media Center/Recognitions.png": "src/assets/SB Wesite images/Media Center/Recognitions.png",
+    "src/assets/SB Wesite images/Media Center/MyThoughts.png": "src/assets/SB Wesite images/Media Center/MyThoughts.png",
+    "src/assets/SB Wesite images/Nation building/WherePolicy.png": "src/assets/SB Wesite images/Nation building/WherePolicy.png",
+    "src/assets/SB Wesite images/Nation building/BiggerPicture.png": "src/assets/SB Wesite images/Nation building/BiggerPicture.png",
+    "src/assets/SB Wesite images/Nation building/Banner.png": "src/assets/SB Wesite images/Nation building/Banner.png",
+    "src/assets/SB Wesite images/Sewa/School.png": "src/assets/SB Wesite images/Sewa/School.png",
+    "src/assets/SB Wesite images/Sewa/University.png": "src/assets/SB Wesite images/Sewa/University.png",
+    "src/assets/SB Wesite images/Sewa/Mentor.png": "src/assets/SB Wesite images/Sewa/Mentor.png",
+    "src/assets/SB Wesite images/Sewa/WhereTheSupport.png": "src/assets/SB Wesite images/Sewa/WhereTheSupport.png",
+    "src/assets/SB Wesite images/Sewa/Entrepreneurship.png": "src/assets/SB Wesite images/Sewa/Entrepreneurship.png",
+    "src/assets/SB Wesite images/Sewa/Banner.png": "src/assets/SB Wesite images/Sewa/Banner.png",
+    "src/assets/SB Wesite images/Sports/WhyUttarakhand.png": "src/assets/SB Wesite images/Sports/WhyUttarakhand.png",
+    "src/assets/SB Wesite images/Sports/SportsEducation.png": "src/assets/SB Wesite images/Sports/SportsEducation.png",
+    "src/assets/SB Wesite images/Sports/UniversitySports.png": "src/assets/SB Wesite images/Sports/UniversitySports.png",
+    "src/assets/SB Wesite images/Sports/TalentDoesNot.png": "src/assets/SB Wesite images/Sports/TalentDoesNot.png",
+    "src/assets/SB Wesite images/Sports/FromCampus.png": "src/assets/SB Wesite images/Sports/FromCampus.png",
+    "src/assets/SB Wesite images/Sports/Banner.png": "src/assets/SB Wesite images/Sports/Banner.png",
+    "src/assets/SB Wesite images/Thought leadership/Banner.png": "src/assets/SB Wesite images/Thought leadership/Banner.png",
+    "src/assets/SB Wesite images/Thought leadership/MyThoughts.png": "src/assets/SB Wesite images/Thought leadership/MyThoughts.png",
+    "src/assets/SB Wesite images/UP Development/MedicalEducationExpansion.png": "src/assets/SB Wesite images/UP Development/MedicalEducationExpansion.png",
+    "src/assets/SB Wesite images/UP Development/Banner.png": "src/assets/SB Wesite images/UP Development/Banner.png",
+    "src/assets/SB Wesite images/Vision 2047/Banner.png": "src/assets/SB Wesite images/Vision 2047/Banner.png",
+    "src/assets/SB Wesite images/Vision 2047/Skill.png": "src/assets/SB Wesite images/Vision 2047/Skill.png",
+    "src/assets/SB Wesite images/Vision 2047/Education.png": "src/assets/SB Wesite images/Vision 2047/Education.png",
+    "src/assets/SB Wesite images/Vision 2047/Accountability.png": "src/assets/SB Wesite images/Vision 2047/Accountability.png",
+    "src/assets/SB Wesite images/Vision 2047/TheRight.png": "src/assets/SB Wesite images/Vision 2047/TheRight.png"
   },
   "journey": [
     {

@@ -3,6 +3,7 @@ import { useSection } from "../cms/contentContext";
 import PageHero from "../components/PageHero";
 export default function SewaPage() {
   const cms = useSection("Sewapage");
+  const heroBanner = cms("f24");
   const classroomImage = cms("f5");
   const SupportImg = cms("f4");
   const mentor = cms("f3");
@@ -22,7 +23,7 @@ export default function SewaPage() {
   }];
   const supportParagraphs = cms("f22").split(/(?<=\.)\s+/).filter(Boolean);
   return <SectionBoundary name="Sewapage"><>
-      <PageHero title={cms("f9")} image={SupportImg} position="center 38%" />
+      <PageHero title={cms("f9")} image={heroBanner} position="center 38%" />
 
       {/* Intro */}
       <section className="mx-auto max-w-6xl px-6 py-12">
@@ -51,7 +52,7 @@ export default function SewaPage() {
       <section className="mx-auto max-w-6xl px-6 py-8">
         <div className="grid items-center gap-8 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-12">
           <div className="mx-auto w-full max-w-[420px] overflow-hidden rounded-xl">
-            <img src={classroomImage} alt={cms("f16")} className="aspect-[4/5] h-full w-full object-cover object-center" />
+            <img src={classroomImage} alt={cms("f16")} className="aspect-[4/5] w-full object-cover object-center" />
           </div>
           <div>
             <h2 className="mb-4 text-2xl font-bold text-[#ff6422]">{cms("f17")}</h2>
@@ -72,7 +73,7 @@ export default function SewaPage() {
             </div>
           </div>
           <div className="mx-auto w-full max-w-[420px] overflow-hidden rounded-xl">
-            <img src={SupportImg} alt={cms("f23")} className="aspect-[4/5] h-full w-full object-cover object-center" />
+            <img src={SupportImg} alt={cms("f23")} className="aspect-[4/5] w-full object-cover object-center" />
           </div>
         </div>
       </section>

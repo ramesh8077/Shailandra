@@ -36,7 +36,7 @@ export default function Journey() {
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {cards.map(card => <article key={card.title} className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl">
-              <div className="aspect-[4/3] w-full overflow-hidden bg-[#edf6fb]">
+              <div className="aspect-[280/185] w-full overflow-hidden bg-[#edf6fb]">
                 <img src={card.image} alt={card.title} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
               </div>
 

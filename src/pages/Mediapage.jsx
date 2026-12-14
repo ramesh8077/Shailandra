@@ -227,7 +227,7 @@ export default function MediaPage() {
         </div>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {factSheet.map(fact => <div key={fact.title} className="rounded-md bg-gray-50 p-4">
-              <img src={fact.image} alt={fact.title} className="mb-4 aspect-[3/2] w-full rounded-md bg-slate-100 object-contain" />
+              <img src={fact.image} alt={fact.title} className="mb-4 aspect-[3/2] w-full rounded-md bg-slate-100 object-cover" />
               <p className="mb-1 font-bold text-gray-900">{fact.title}</p>
               <p className="text-sm leading-relaxed text-gray-600"><HighlightedAwards text={fact.text} /></p>
             </div>)}
@@ -270,7 +270,7 @@ export default function MediaPage() {
       <section className="mx-auto max-w-6xl px-6 pb-12">
         <div className="grid gap-10 md:grid-cols-[280px_1fr]">
           <div>
-            <img src={bioPhoto} alt={cms("f68")} className="block h-auto w-full rounded-md object-cover" />
+            <img src={bioPhoto} alt={cms("f68")} className="mx-auto block aspect-square w-full max-w-[280px] rounded-md object-cover" />
           </div>
           <div>
             <div className="mb-4 flex gap-6 border-b border-gray-200">

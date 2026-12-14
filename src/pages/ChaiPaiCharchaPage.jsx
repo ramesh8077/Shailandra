@@ -10,6 +10,7 @@ import episode5Image from "../assets/WebImages/EP-5.jpg";
 import episode6Image from "../assets/WebImages/EP-6.jpg";
 export default function ChaiPeCharchaPage() {
   const cms = useSection("ChaiPaiCharchaPage");
+  const heroBanner = cms("f2");
   const seasonImage = cms("f1");
   const episodes = [{
     image: episode1Image,
@@ -37,7 +38,7 @@ export default function ChaiPeCharchaPage() {
     link: "https://www.youtube.com/shorts/hwM3ahuLfx0"
   }];
   return <SectionBoundary name="ChaiPaiCharchaPage"><>
-      <PageHero title="Coffee Pe Charcha 2047" image={seasonImage} />
+      <PageHero title="Coffee Pe Charcha 2047" image={heroBanner} />
 
       {/* Intro */}
       <section className="mx-auto max-w-6xl px-6 py-12">

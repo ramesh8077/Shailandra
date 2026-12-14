@@ -50,14 +50,14 @@ export default function Footer() {
           </form>
         </div>
 
-        <div className="grid gap-10 border-b border-orange-200 py-8 md:grid-cols-2 lg:grid-cols-[1.2fr_0.8fr_0.95fr] lg:gap-16">
+        <div className="grid gap-8 border-b border-orange-200 py-8 md:grid-cols-[1.2fr_0.75fr_1fr] md:gap-10 lg:grid-cols-[1.2fr_0.8fr_0.95fr] lg:gap-16">
           <div>
             <h2 className="text-2xl font-extrabold text-[#f05d25]">Learning. Leading. Giving Back.</h2>
             {cms("f29") && <p className="mt-4 max-w-2xl whitespace-pre-line text-sm leading-7 text-slate-700">{cms("f29")}</p>}
           </div>
-          <div className="mx-auto w-fit text-left">
+          <div className="w-full text-left md:mx-auto md:w-fit">
             <h3 className="text-lg font-bold text-[#10283d]">Quick links</h3>
-            <nav aria-label="Quick links" className="mt-2 grid grid-cols-1 justify-items-start gap-y-3 text-left text-sm text-slate-700">
+            <nav aria-label="Quick links" className="mt-3 grid grid-cols-2 justify-items-start gap-x-6 gap-y-3 text-left text-sm text-slate-700 sm:grid-cols-3 md:mt-2 md:grid-cols-1">
               {quickLinks.map(item => <Link key={item.name} to={item.href} className="transition-colors hover:text-[#ff6422]">{item.name}</Link>)}
             </nav>
           </div>

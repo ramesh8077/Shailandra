@@ -36,7 +36,7 @@ export default function Stats() {
 
         {/* Statistics */}
         <div className="mx-auto grid max-w-6xl grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-3 lg:grid-cols-5 lg:gap-x-8">
-          {stats.map(stat => <div key={stat.id} className="flex min-w-0 flex-col items-center text-center">
+          {stats.map(stat => <div key={stat.id} className="flex min-w-0 flex-col items-center text-center last:col-span-2 sm:last:col-span-1">
               {/* Icon */}
               <span className="mb-3 grid h-14 w-14 place-items-center rounded-lg bg-white/90 text-2xl text-[#ff6422] shadow-sm">
                 <stat.Icon aria-hidden="true" />

@@ -71,17 +71,12 @@ export default function Features() {
         </div>
 
         {/* Feature cards */}
-        <div className="grid gap-6 lg:grid-cols-2">
-          {features.map(feature => <article key={feature.title} className="group grid overflow-hidden rounded-2xl bg-[#f8f9fb] shadow-[0_8px_30px_rgba(15,39,59,0.06)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_15px_40px_rgba(15,39,59,0.12)] sm:grid-cols-[190px_1fr]">
+        <div className="grid gap-6 xl:grid-cols-2">
+          {features.map(feature => <article key={feature.title} className="group grid overflow-hidden rounded-2xl bg-[#f8f9fb] shadow-[0_8px_30px_rgba(15,39,59,0.06)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_15px_40px_rgba(15,39,59,0.12)] sm:grid-cols-[265px_1fr]">
               {/* Feature image */}
-              <div className="overflow-hidden sm:h-full sm:min-h-[290px]">
-  <img src={feature.image} alt={feature.title} className="
-      block h-auto w-full
-      transition duration-500
-      sm:h-full sm:object-cover sm:object-center
-      sm:group-hover:scale-105
-    " />
-</div>
+              <div className="aspect-[230/288] overflow-hidden sm:aspect-auto sm:h-full sm:min-h-[290px]">
+                <img src={feature.image} alt={feature.title} className="block h-full w-full object-cover object-center transition duration-500 sm:group-hover:scale-105" />
+              </div>
 
               {/* Feature content */}
               <div className="flex flex-col p-6 sm:p-7">

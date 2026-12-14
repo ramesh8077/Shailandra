@@ -157,7 +157,7 @@ export default function ContactInsights() {
           </div>
 
           {/* Right Insights */}
-          <div style={contactColumnHeight ? { height: `${contactColumnHeight}px` } : undefined} className="flex w-full max-w-[440px] flex-col overflow-hidden lg:min-h-0 lg:justify-self-end">
+          <div style={contactColumnHeight ? { height: `${contactColumnHeight}px` } : undefined} className="flex w-full flex-col overflow-hidden lg:min-h-0 lg:max-w-[440px] lg:justify-self-end">
             <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
               <div>
                 <h2 className="text-2xl font-extrabold text-[#10283d] sm:text-3xl">{cms("f25")}</h2>
@@ -174,10 +174,10 @@ export default function ContactInsights() {
               </a>
             </div>
 
-            {/* Scrollable video list */}
-            <div role="region" aria-label="Latest insights videos" className="flex min-h-0 flex-1 flex-col overflow-x-hidden overflow-y-auto overscroll-y-contain snap-y snap-mandatory [scrollbar-width:thin] [scrollbar-color:#ff6422_transparent]">
+            {/* Video list: responsive grid on mobile/tablet, snap-scroll column on desktop */}
+            <div role="region" aria-label="Latest insights videos" className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:flex lg:min-h-0 lg:flex-1 lg:flex-col lg:gap-0 lg:overflow-x-hidden lg:overflow-y-auto lg:overscroll-y-contain lg:snap-y lg:snap-mandatory lg:[scrollbar-width:thin] lg:[scrollbar-color:#ff6422_transparent]">
               {insightPages.map((page) => (
-                <div key={page[0].id} className="flex flex-col gap-2 lg:h-full lg:min-h-full lg:shrink-0 lg:snap-start lg:py-1">
+                <div key={page[0].id} className="contents lg:flex lg:h-full lg:min-h-full lg:shrink-0 lg:flex-col lg:gap-2 lg:snap-start lg:py-1">
                   {page.map((insight) => (
                     <button
                       type="button"

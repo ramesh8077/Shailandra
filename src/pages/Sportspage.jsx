@@ -7,8 +7,8 @@ function SportCard({
   children
 }) {
   return <article className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm transition-shadow hover:shadow-lg">
-      <div className="aspect-[16/10] overflow-hidden bg-slate-100">
-        <img src={image} alt={title} className="h-full w-full object-cover" />
+      <div className="aspect-[1160/564] overflow-hidden bg-slate-100">
+        <img src={image} alt={title} className="h-full w-full object-cover object-center" />
       </div>
       <div className="p-5 sm:p-6">
         <h2 className="mb-3 text-xl font-bold text-[#ff6422]">{title}</h2>
@@ -18,13 +18,14 @@ function SportCard({
 }
 export default function SportsPage() {
   const cms = useSection("Sportspage");
+  const heroBanner = cms("f17");
   const Franchise = cms("f5");
   const Address = cms("f4");
   const Sports = cms("f3");
   const scholarshipsImage = cms("f2");
   const whyCricketImage = cms("f1");
   return <SectionBoundary name="Sportspage"><>
-      <PageHero title={cms("f6")} image={Sports} position="center 35%" />
+      <PageHero title={cms("f6")} image={heroBanner} position="center 35%" />
 
       {/* Cards grid */}
       <section className="mx-auto max-w-6xl px-6 py-12">

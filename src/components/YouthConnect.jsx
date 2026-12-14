@@ -17,7 +17,7 @@ export default function YouthConnect() {
           </div>
 
           {/* Right image */}
-          <div className="flex min-h-[240px] items-center justify-center sm:min-h-[300px] lg:justify-end">
+          <div className="flex min-h-[160px] items-center justify-center sm:min-h-[240px] lg:min-h-[300px] lg:justify-end">
             <img src={YouthImg} alt={cms("f16")} className="h-auto max-h-[320px] w-full max-w-[570px] object-contain object-center" />
           </div>
         </div>

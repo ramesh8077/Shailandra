@@ -89,7 +89,7 @@ export default function JourneyPage() {
                 </article>)}
             </div>
 
-            <Photo src={TimelineImg} className="h-[min(78vw,480px)] min-h-[300px] w-full rounded-3xl bg-cover bg-center shadow-lg lg:h-[480px]" />
+            <Photo src={TimelineImg} className="mx-auto aspect-[439/480] w-full max-w-[439px] rounded-3xl bg-cover bg-center shadow-lg" />
           </div>
         </div>
       </section>
@@ -101,7 +101,7 @@ export default function JourneyPage() {
 
           <div className="mt-8 flex snap-x gap-5 overflow-x-auto pb-4 lg:grid lg:grid-cols-5 lg:overflow-visible">
             {beliefs.map(belief => <article key={belief.label} className="min-w-[210px] snap-center rounded-2xl bg-[#fbfbfc] p-4 text-center shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-lg lg:min-w-0">
-                <Photo src={belief.image} className="mx-auto h-40 w-full rounded-xl bg-cover bg-center" />
+                <Photo src={belief.image} className="mx-auto aspect-[168/160] w-40 max-w-full rounded-xl bg-cover bg-center" />
 
                 <p className="mx-auto mt-4 max-w-[170px] text-sm leading-5 text-slate-700">
                   {belief.label}

@@ -4,7 +4,6 @@ import { Link, useLocation } from "react-router-dom";
 export default function Hero() {
   const cms = useSection("Hero");
   const { pathname } = useLocation();
-  const ShalinderImg = cms("f2");
   const HeroBg = cms("f1");
   const roles = [{
     label: cms("f3"),
@@ -15,16 +14,13 @@ export default function Hero() {
     path: "/nation-building",
     active: pathname === "/nation-building"
   }];
-  return <SectionBoundary name="Hero"><section id="home" className="relative isolate overflow-hidden bg-[#edf6fb]">
-      {/* Background */}
-      <img src={HeroBg} alt="" aria-hidden="true" className="absolute inset-0 -z-20 h-full w-full object-cover object-center" />
+  return <SectionBoundary name="Hero"><section id="home" className="relative overflow-hidden bg-white">
+      {/* Hero background image scaled smoothly in place */}
+      <img src={HeroBg} alt={cms("f13")} className="pointer-events-none absolute bottom-0 right-0 h-[85%] w-auto max-w-none object-contain object-right-bottom opacity-20 sm:inset-y-0 sm:h-full sm:opacity-100" />
 
-      {/* White gradient behind text */}
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-white via-white/75 to-white/5" />
-
-      <div className="page-wrap relative min-h-[470px]">
+      <div className="page-wrap relative z-10 min-h-[360px] sm:min-h-[340px] md:min-h-[420px] lg:min-h-[500px] xl:min-h-[580px]">
         {/* Text content */}
-        <div className="relative z-20 flex min-h-[470px] max-w-full flex-col justify-center py-10 sm:max-w-[72%] lg:max-w-[56%] lg:py-14">
+        <div className="flex min-h-[360px] max-w-full flex-col justify-center py-8 sm:min-h-[340px] sm:max-w-[50%] sm:py-10 md:min-h-[420px] md:max-w-[48%] lg:min-h-[500px] lg:py-12 xl:min-h-[580px] xl:max-w-[50%] xl:py-14">
           <div className="max-w-[650px]">
             {/* Hindi heading */}
             <h1 className="font-hindi text-[28px] font-black leading-[1.18] tracking-[-0.025em] text-black  sm:text-[34px] lg:text-[40px] xl:text-[42px]">
@@ -56,15 +52,6 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Person image */}
-        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 hidden w-[51%] lg:block">
-          <img src={ShalinderImg} alt={cms("f13")} className="absolute bottom-0 right-[-5%] h-[97%] w-auto max-w-none object-contain object-bottom lg:h-[99%]" />
-        </div>
-      </div>
-
-      {/* Mobile person background */}
-      <div className="pointer-events-none absolute inset-y-0 right-0 -z-[5] w-[70%] opacity-20 lg:hidden">
-        <img src={ShalinderImg} alt="" aria-hidden="true" className="absolute bottom-0 right-[-30%] h-[85%] w-auto max-w-none object-contain object-bottom" />
       </div>
     </section></SectionBoundary>;
 }

@@ -8,6 +8,7 @@ export default function NationBuildingPage() {
   const closingSentenceIndex = nationBuildingThought.lastIndexOf(closingSentence);
   const viksitBharatImage = cms("f2");
   const policyMeetsPeopleImage = cms("f1");
+  const heroBanner = cms("f3");
   const coffeePeCharchaVideos = [{
     title: "Success isn’t just about how much you earn.",
     videoId: "hwM3ahuLfx0"
@@ -23,7 +24,7 @@ export default function NationBuildingPage() {
   // (and their own screenshot images) once you have them.
 
   return <SectionBoundary name="Nationbuildingpage"><>
-      <PageHero title={cms("f18")} image={policyMeetsPeopleImage} />
+      <PageHero title={cms("f18")} image={heroBanner} />
 
       {/* Where Policy Meets People */}
       <section className="mx-auto max-w-6xl px-6 py-12">
