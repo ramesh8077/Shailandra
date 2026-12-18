@@ -2,40 +2,34 @@ import { SectionBoundary } from "../cms/PublicCMS";
 import { useSection } from "../cms/contentContext";
 import PageHero from "../components/PageHero";
 import { FaInstagram, FaYoutube } from "react-icons/fa6";
-import episode1Image from "../assets/WebImages/EP-1.jpg";
-import episode2Image from "../assets/WebImages/EP-2.jpg";
-import episode3Image from "../assets/WebImages/EP-3.jpg";
-import episode4Image from "../assets/WebImages/EP-4.jpg";
-import episode5Image from "../assets/WebImages/EP-5.jpg";
-import episode6Image from "../assets/WebImages/EP-6.jpg";
 export default function ChaiPeCharchaPage() {
   const cms = useSection("ChaiPaiCharchaPage");
   const heroBanner = cms("f2");
   const seasonImage = cms("f1");
   const episodes = [{
-    image: episode1Image,
-    title: "Jobs for Bharat 2047",
-    link: "https://www.youtube.com/shorts/GMydyafcAZE"
+    videoId: "txFvX39Yg2E",
+    title: "Episode 1: विकसित भारत 2047 आख़िर है क्या?",
+    link: "https://www.youtube.com/shorts/txFvX39Yg2E"
   }, {
-    image: episode2Image,
-    title: "India's manufacturing moment?",
-    link: "https://www.youtube.com/shorts/ms8W8Foymzo"
+    videoId: "66B3SkxGOwo",
+    title: "Episode 2: 2047 ही क्यों? 2040 क्यों नहीं?",
+    link: "https://www.youtube.com/shorts/66B3SkxGOwo"
   }, {
-    image: episode3Image,
-    title: "Degree se skills tak",
-    link: "https://www.youtube.com/shorts/4LjDu5481PA"
+    videoId: "IBjqYx8MWyE",
+    title: "Episode 3: सप्त धारा - विकास की सात धाराएँ",
+    link: "https://www.youtube.com/shorts/IBjqYx8MWyE"
   }, {
-    image: episode4Image,
-    title: "AI: friend or foe?",
-    link: "https://www.youtube.com/shorts/JojQiOy0KOc"
+    videoId: "YfTIPwmrKlM",
+    title: "Episode 4: आर्थिक विकास का असली पैमाना",
+    link: "https://www.youtube.com/shorts/YfTIPwmrKlM"
   }, {
-    image: episode5Image,
-    title: "Clean India, green India?",
-    link: "https://www.youtube.com/shorts/bbCzJ1iaXiw"
+    videoId: "wWRPXlSRwZA",
+    title: "Episode 5: विकास की रफ़्तार और निरंतरता",
+    link: "https://www.youtube.com/shorts/wWRPXlSRwZA"
   }, {
-    image: episode6Image,
-    title: "Bharat in a multipolar world",
-    link: "https://www.youtube.com/shorts/hwM3ahuLfx0"
+    videoId: "-bUB62rpV20",
+    title: "Episode 7: टमाटर खेत में 5, शहर में 50 - कौन खा रहा है?",
+    link: "https://www.youtube.com/shorts/-bUB62rpV20"
   }];
   return <SectionBoundary name="ChaiPaiCharchaPage"><>
       <PageHero title="Coffee Pe Charcha 2047" image={heroBanner} />
@@ -75,13 +69,25 @@ export default function ChaiPeCharchaPage() {
         <h2 className="mb-3 text-center text-3xl font-extrabold text-[#ff6422]">Coffee Pe Charcha</h2>
         <p className="mb-8 text-center text-sm leading-6 text-gray-600">A YouTube series on the ideas and questions shaping India’s future. Watch the latest episodes below.</p>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {episodes.map(episode => <a key={episode.title} href={episode.link} target="_blank" rel="noopener noreferrer" className="overflow-hidden rounded-xl bg-[#ff6422] text-white transition hover:-translate-y-1 hover:shadow-lg">
-              <img src={episode.image} alt={episode.title} className="aspect-video w-full object-cover" />
-              <div className="flex min-h-20 items-center justify-between gap-3 px-5 py-4">
-                <span className="font-semibold leading-snug">{episode.title}</span>
-                <FaYoutube aria-hidden="true" className="shrink-0 text-xl" />
+          {episodes.map(episode => <article key={episode.videoId} className="flex flex-col overflow-hidden rounded-xl bg-[#ff6422] text-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+              <div className="aspect-video w-full bg-black">
+                <iframe
+                  src={`https://www.youtube-nocookie.com/embed/${episode.videoId}`}
+                  title={episode.title}
+                  loading="lazy"
+                  className="h-full w-full"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                />
               </div>
-            </a>)}
+              <div className="flex min-h-20 flex-1 items-center justify-between gap-3 px-5 py-4">
+                <span className="font-semibold leading-snug">{episode.title}</span>
+                <a href={episode.link} target="_blank" rel="noopener noreferrer" aria-label={`Watch ${episode.title} on YouTube`} className="shrink-0 rounded-full p-1.5 text-white transition hover:bg-white/15">
+                  <FaYoutube aria-hidden="true" className="text-xl" />
+                </a>
+              </div>
+            </article>)}
         </div>
       </section>
 
