@@ -4,9 +4,6 @@ import { useState } from "react";
 import PageHero from "../components/PageHero";
 import { PostList } from "../cms/PublicCMS";
 import HighlightedAwards from "../components/HighlightedAwards";
-import nationTodayClipping from "../assets/media/nation-today.webp";
-import sundayChronicleClipping from "../assets/media/sunday-chronicle.webp";
-import dailyTimesClipping from "../assets/media/daily-times.webp";
 import sapnoKoAbsarClipping from "../assets/sapno ko absar .jpeg";
 import howCanUniversitiesClipping from "../assets/how can Universities.jpeg";
 import vebsayikSikchaClipping from "../assets/vebsayik sikcha.jpeg";
@@ -217,30 +214,6 @@ export default function MediaPage() {
             excerpt: 'व्यावसायिक शिक्षा में मध्यप्रदेश देश में अग्रणी',
             alt: 'Navabharat Newspaper clipping: व्यावसायिक शिक्षा में मध्यप्रदेश देश में अग्रणी',
             cover: vebsayikSikchaClipping
-          },
-          {
-            id: 'print-nation-today-stronger-tomorrow',
-            type: 'news',
-            category: 'Print Spotlight',
-            title: 'A Stronger Tomorrow Together',
-            excerpt: 'Nation Today · Development, opportunities and people first.',
-            cover: nationTodayClipping
-          },
-          {
-            id: 'print-sunday-chronicle-people-progress',
-            type: 'news',
-            category: 'Print Spotlight',
-            title: 'People at the Heart of Progress',
-            excerpt: 'The Sunday Chronicle · A conversation on development, opportunities and a stronger society.',
-            cover: sundayChronicleClipping
-          },
-          {
-            id: 'print-daily-times-leadership',
-            type: 'news',
-            category: 'Print Spotlight',
-            title: 'Leadership for a Stronger Tomorrow',
-            excerpt: 'The Daily Times · Vision, commitment and impact.',
-            cover: dailyTimesClipping
           }
         ]}
         emptyMessage="No newspaper clippings have been added yet. Upload print coverage under Print Spotlight in the CMS."
