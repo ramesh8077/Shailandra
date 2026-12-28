@@ -7,6 +7,9 @@ import HighlightedAwards from "../components/HighlightedAwards";
 import nationTodayClipping from "../assets/media/nation-today.webp";
 import sundayChronicleClipping from "../assets/media/sunday-chronicle.webp";
 import dailyTimesClipping from "../assets/media/daily-times.webp";
+import sapnoKoAbsarClipping from "../assets/sapno ko absar .jpeg";
+import howCanUniversitiesClipping from "../assets/how can Universities.jpeg";
+import vebsayikSikchaClipping from "../assets/vebsayik sikcha.jpeg";
 export default function MediaPage() {
   const cms = useSection("Mediapage");
   const pressTimesNow = cms("f23");
@@ -188,6 +191,33 @@ export default function MediaPage() {
         imageLightbox
         searchable={false}
         fallbackItems={[
+          {
+            id: 'print-grihshobha-sapno-ko-avsar',
+            type: 'news',
+            category: 'Print Spotlight',
+            title: 'सपनों को अवसर देने और भविष्य संवारने का संकल्प',
+            excerpt: 'Grihshobha Magazine · Edition: December, 2026 · Page No. 63',
+            alt: 'Grihshobha Magazine December 2026 Page 63 clipping: सपनों को अवसर देने और भविष्य संवारने का संकल्प',
+            cover: sapnoKoAbsarClipping
+          },
+          {
+            id: 'print-business-guardian-universities-youth-empowerment',
+            type: 'news',
+            category: 'Print Spotlight',
+            title: 'The Business Guardian Newspaper',
+            excerpt: 'How Can Universities Become Platforms for Youth Empowerment, Entrepreneurship and Nation-Building?',
+            alt: 'The Business Guardian Newspaper clipping: How Can Universities Become Platforms for Youth Empowerment, Entrepreneurship and Nation-Building?',
+            cover: howCanUniversitiesClipping
+          },
+          {
+            id: 'print-navabharat-vyavsayik-shiksha-mp',
+            type: 'news',
+            category: 'Print Spotlight',
+            title: 'Navabharat Newspaper',
+            excerpt: 'व्यावसायिक शिक्षा में मध्यप्रदेश देश में अग्रणी',
+            alt: 'Navabharat Newspaper clipping: व्यावसायिक शिक्षा में मध्यप्रदेश देश में अग्रणी',
+            cover: vebsayikSikchaClipping
+          },
           {
             id: 'print-nation-today-stronger-tomorrow',
             type: 'news',

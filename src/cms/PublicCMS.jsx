@@ -271,16 +271,17 @@ export function PostList({
   const hasResults = result.items.length > 0;
   if (hideWhenEmpty && !hasResults) return null;
   const renderCard = post => {
+    const coverAlt = mediaAltFor(post.cover, context?.media) || post.alt || '';
     const card = <article className={`flex h-full min-w-0 flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm ${layout === 'rail' ? 'w-[min(82vw,340px)] shrink-0 snap-start' : ''}`}>
-      {post.cover && (imageLightbox ? <button type="button" onClick={() => setActiveImage(post)} aria-label={`Enlarge ${sentenceCase(post.title)}`} className="group relative block aspect-[4/3] w-full overflow-hidden bg-slate-100 text-left">
-        <img src={mediaSrc(post.cover)} alt={mediaAltFor(post.cover, context?.media)} loading="lazy" className="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
-        <span className="absolute bottom-3 right-3 rounded-full bg-black/70 px-3 py-1 text-xs font-semibold text-white">View image</span>
+      {post.cover && (imageLightbox ? <button type="button" onClick={() => setActiveImage(post)} aria-label={`Enlarge ${sentenceCase(post.title)}`} className="group relative block aspect-[16/10] w-full overflow-hidden border-b border-slate-100 bg-slate-50 p-2 text-left">
+        <img src={mediaSrc(post.cover)} alt={coverAlt} loading="lazy" className="h-full w-full object-contain transition duration-300 group-hover:scale-[1.02]" />
+        <span className="absolute bottom-2.5 right-2.5 rounded-full bg-black/75 px-3 py-1 text-xs font-semibold text-white">View image</span>
       </button> : <div className="aspect-[4/3] w-full overflow-hidden bg-slate-100">
-        <img src={mediaSrc(post.cover)} alt={mediaAltFor(post.cover, context?.media)} loading="lazy" className="h-full w-full object-cover" />
+        <img src={mediaSrc(post.cover)} alt={coverAlt} loading="lazy" className="h-full w-full object-cover" />
       </div>)}
       <div className="flex flex-1 flex-col p-5">
         {outbound && post.publication && <p className="mb-2 text-xs font-bold uppercase tracking-wide text-slate-500">{post.publication}</p>}
-        <h3 className="post-card-title text-lg font-bold text-[#f05d25]">{sentenceCase(post.title)}</h3>
+        <h3 className={`post-card-title ${imageLightbox ? 'line-clamp-none' : ''} text-lg font-bold text-[#f05d25]`}>{sentenceCase(post.title)}</h3>
         {post.excerpt && <p className="post-card-excerpt mt-3 text-sm leading-6 text-slate-600">{post.excerpt}</p>}
         {!imageLightbox && <span className="mt-auto pt-4 text-sm font-bold text-[#f05d25]">{outbound ? 'Read original coverage' : 'Read more'} <span aria-hidden="true">→</span></span>}
       </div>
@@ -335,8 +336,11 @@ export function PostList({
       {activeImage && <div role="dialog" aria-modal="true" aria-label={activeImage.title} onClick={event => event.target === event.currentTarget && setActiveImage(null)} className="fixed inset-0 z-50 grid place-items-center bg-black/80 p-4" onKeyDown={event => event.key === 'Escape' && setActiveImage(null)}>
         <div className="relative max-h-full max-w-6xl rounded-xl bg-white p-3 shadow-2xl">
           <button type="button" onClick={() => setActiveImage(null)} aria-label="Close enlarged image" className="absolute right-5 top-5 z-10 grid h-10 w-10 place-items-center rounded-full bg-black/70 text-2xl text-white">×</button>
-          <img src={mediaSrc(activeImage.cover)} alt={mediaAltFor(activeImage.cover, context?.media)} className="max-h-[85vh] max-w-full rounded-lg object-contain" />
-          <p className="px-2 py-3 text-sm font-semibold text-[#10283d]">{sentenceCase(activeImage.title)}</p>
+          <img src={mediaSrc(activeImage.cover)} alt={mediaAltFor(activeImage.cover, context?.media) || activeImage.alt || ''} className="max-h-[85vh] max-w-full rounded-lg object-contain" />
+          <div className="px-2 py-3">
+            <p className="text-sm font-semibold text-[#10283d]">{sentenceCase(activeImage.title)}</p>
+            {activeImage.excerpt && <p className="mt-1 text-xs text-slate-600">{activeImage.excerpt}</p>}
+          </div>
         </div>
       </div>}
     </div>
