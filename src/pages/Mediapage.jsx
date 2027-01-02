@@ -6,7 +6,12 @@ import { PostList } from "../cms/PublicCMS";
 import HighlightedAwards from "../components/HighlightedAwards";
 import sapnoKoAbsarClipping from "../assets/sapno ko absar .jpeg";
 import howCanUniversitiesClipping from "../assets/how can Universities.jpeg";
-import vebsayikSikchaClipping from "../assets/vebsayik sikcha.jpeg";
+import navabharatVyavsayikClipping from "../assets/media/navabharat-vyavsayik-shiksha-oct-2026.jpg";
+import hansIndiaGenZClipping from "../assets/media/hans-india-gen-z-nov-2026.jpg";
+import hansIndiaStudentsNeedClipping from "../assets/media/hans-india-what-students-need-oct-2026.jpg";
+import aerDec2026Page1 from "../assets/media/asia-education-review-dec-2026-p1.webp";
+import aerDec2026Page2 from "../assets/media/asia-education-review-dec-2026-p2.webp";
+import aerDec2026Page3 from "../assets/media/asia-education-review-dec-2026-p3.webp";
 export default function MediaPage() {
   const cms = useSection("Mediapage");
   const pressTimesNow = cms("f23");
@@ -135,11 +140,157 @@ export default function MediaPage() {
         type="news"
         category="Digital Spotlight"
         title="In the digital spotlight"
-        limit={8}
-        layout="rail"
+        limit={9}
+        layout="grid"
         outbound
         searchable={false}
         fallbackItems={[
+          {
+            id: 'media-et-education-decade-old-curriculum',
+            type: 'news',
+            category: 'Digital Spotlight',
+            title: '"A Decade-old Curriculum Cannot Prepare Students for Tomorrow\'s Economy": Chancellor, Pratap University',
+            excerpt: 'Shailendra Bhadauria speaks with ET Education on modernising curricula to match the pace of technological and economic change.',
+            sourceUrl: 'https://education.economictimes.indiatimes.com/news/higher-education/a-decade-old-curriculum-cannot-prepare-students-for-tomorrows-economy-chancellor-pratap-university/136720402',
+            publication: 'ET Education (The Economic Times)',
+            date: '15 Dec 2026'
+          },
+          {
+            id: 'media-educationworld-work-integrated-learning',
+            type: 'news',
+            category: 'Digital Spotlight',
+            title: 'Rethinking Higher Education: Should India Adopt Work-Integrated Learning Models?',
+            excerpt: 'An opinion piece exploring how work-integrated learning models can strengthen student readiness and employability in India.',
+            sourceUrl: 'https://educationworld.in/rethinking-higher-education-should-india-adopt-work-integrated-learning-models/',
+            publication: 'EducationWorld',
+            date: '14 Dec 2026'
+          },
+          {
+            id: 'media-aer-asia-global-destination-online',
+            type: 'news',
+            category: 'Digital Spotlight',
+            title: 'Can Asia Become a Global Destination for Higher Education & Research?',
+            excerpt: 'Shailendra Bhadauria discusses research excellence, NEP 2020, global collaborations and Asia\'s rising role in higher education.',
+            sourceUrl: 'https://www.asiaeducationreview.com/viewpoint/can-asia-become-a-global-destination-for-higher-education-and-research-nwid-6675.html',
+            publication: 'Asia Education Review',
+            date: '02 Dec 2026',
+            socialLinks: [
+              { label: 'Instagram', url: 'https://www.instagram.com/p/DgeZzXbNoNr/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==' },
+              { label: 'Facebook', url: 'https://www.facebook.com/share/p/1KQAyKdkDr/' },
+              { label: 'LinkedIn', url: 'https://www.linkedin.com/feed/update/urn:li:activity:7534127599254499329' },
+              { label: 'X', url: 'https://x.com/asia_edu_review/status/2128363702630187401?a=k3sHUR34OZKx1sJiT6s&s=20' }
+            ]
+          },
+          {
+            id: 'media-bw-wellbeing-emotional-wellbeing',
+            type: 'news',
+            category: 'Digital Spotlight',
+            title: 'Beyond Academic Excellence: Emotional Wellbeing',
+            excerpt: 'A perspective on why campuses must nurture emotional resilience and mental wellbeing alongside academic achievement.',
+            sourceUrl: 'https://www.bwwellbeingworld.com/article/beyond-academic-excellence-emotional-wellbeing-635753',
+            publication: 'Business World (BW Wellbeing World)',
+            date: '30 Nov 2026'
+          },
+          {
+            id: 'media-news18-hindi-career-guidance',
+            type: 'news',
+            category: 'Digital Spotlight',
+            title: '12वीं के बाद गलत कोर्स चुनकर बर्बाद होगी जिंदगी, सालों-साल नहीं मिलेगी नौकरी',
+            excerpt: 'कॉलेज में दाखिले से पहले करियर गाइडेंस क्यों जरूरी है और सही डिग्री व कॉलेज चुनने के महत्व पर विचार।',
+            sourceUrl: 'https://hindi.news18.com/news/career/education-career-guidance-before-college-admission-why-choosing-wrong-college-degree-cost-career-11014641.html',
+            publication: 'News18 Hindi',
+            date: '26 Nov 2026'
+          },
+          {
+            id: 'media-education-edge-global-interdisciplinary',
+            type: 'news',
+            category: 'Digital Spotlight',
+            title: 'The Future of Indian Higher Education Lies in Interdisciplinary Learning: Why Students Must Study Beyond Their Chosen Specialisation',
+            excerpt: 'Why multidisciplinary exposure prepares graduates to adapt to evolving industries and complex real-world problems.',
+            sourceUrl: 'https://educationedgeglobal.in/the-future-of-indian-higher-education-lies-in-interdisciplinary-learning-why-students-must-study-beyond-their-chosen-specialisation/',
+            publication: 'Education Edge Global',
+            date: '23 Nov 2026'
+          },
+          {
+            id: 'media-hans-india-gen-z-personalised',
+            type: 'news',
+            category: 'Digital Spotlight',
+            title: 'Why Gen Z needs personalised flexible & experience-led higher education',
+            excerpt: 'Shailendra Bhadauria examines how flexible learning, practical assignments and mentorship prepare Gen Z for changing careers.',
+            sourceUrl: 'https://www.thehansindia.com/amp/hans/young-hans/why-gen-z-needs-personalised-flexible-experience-led-higher-education-1142484',
+            publication: 'The Hans India',
+            date: '16 Nov 2026'
+          },
+          {
+            id: 'media-aer-childrens-day-2026',
+            type: 'news',
+            category: 'Digital Spotlight',
+            title: "Children's Day 2026: Beyond Celebrations, Towards a Better Future",
+            excerpt: 'Reflecting on meaningful educational commitments needed to shape confident, future-ready children.',
+            sourceUrl: 'https://www.asiaeducationreview.com/article/children-s-day-2026-beyond-celebrations-towards-a-better-future-nwid-6619.html',
+            publication: 'Asia Education Review',
+            date: '14 Nov 2026'
+          },
+          {
+            id: 'media-et-education-beyond-placements',
+            type: 'news',
+            category: 'Digital Spotlight',
+            title: 'Beyond placements: Are we measuring student success the right way?',
+            excerpt: 'Redefining student success in higher education beyond first job placements to include long-term capability and growth.',
+            sourceUrl: 'https://education.economictimes.indiatimes.com/news/higher-education/beyond-placements-are-we-measuring-student-success-the-right-way/135758118',
+            publication: 'ET Education (The Economic Times)',
+            date: '12 Nov 2026'
+          },
+          {
+            id: 'media-hans-india-higher-education',
+            type: 'news',
+            category: 'Digital Spotlight',
+            title: 'What students need from higher education today?',
+            excerpt: 'A perspective on combining academic learning with practical experience, adaptability and real-world skills.',
+            sourceUrl: 'https://www.thehansindia.com/hans/young-hans/what-students-need-from-higher-education-today-1133104',
+            publication: 'The Hans India',
+            date: '17 Oct 2026'
+          },
+          {
+            id: 'media-navabharat-vyavsayik-shiksha-online',
+            type: 'news',
+            category: 'Digital Spotlight',
+            title: 'व्यावसायिक शिक्षा में मप्र देश में अग्रणी पढ़ाई के साथ कौशल विकास में रचा इतिहास',
+            excerpt: 'राष्ट्रीय शिक्षा नीति 2020 के तहत व्यावसायिक शिक्षा और कौशल विकास के प्रभाव पर नवभारत की रिपोर्ट।',
+            sourceUrl: 'https://navabharat.com/?p=581894',
+            publication: 'Navabharat Online',
+            date: '14 Oct 2026'
+          },
+          {
+            id: 'media-et-education-youth-empowerment',
+            type: 'news',
+            category: 'Digital Spotlight',
+            title: 'How Can Universities Become Platforms for Youth Empowerment, Entrepreneurship and Nation Building?',
+            excerpt: 'Exploring how higher education institutions can build innovation cultures, startup cells and responsible leadership.',
+            sourceUrl: 'https://education.economictimes.indiatimes.com/news/higher-education/how-can-universities-become-platforms-for-youth-empowerment-entrepreneurship-and-nation-building/133998847',
+            publication: 'ET Education',
+            date: '10 Sep 2026'
+          },
+          {
+            id: 'media-bw-education-job-creators',
+            type: 'news',
+            category: 'Digital Spotlight',
+            title: 'Universities Must Create Job Creators',
+            excerpt: 'Why higher education must move beyond job-seeking mindsets to foster entrepreneurship and venture building.',
+            sourceUrl: 'https://www.bweducation.com/article/universities-must-create-job-creators-623091',
+            publication: 'BW Education',
+            date: '10 Sep 2026'
+          },
+          {
+            id: 'media-zee-news-employability-gap',
+            type: 'news',
+            category: 'Digital Spotlight',
+            title: 'India produces millions of graduates every year, so why are employers still struggling to hire?',
+            excerpt: 'Examining the gap between academic degrees and industry-ready skills across Indian higher education.',
+            sourceUrl: 'https://zeenews.india.com/education/india-produces-millions-of-graduates-every-year-so-why-are-employers-still-struggling-to-hire-3067275.html',
+            publication: 'Zee News',
+            date: '19 Aug 2026'
+          },
           {
             id: 'media-ht-gen-z-viksit-bharat',
             type: 'news',
@@ -148,15 +299,6 @@ export default function MediaPage() {
             excerpt: 'Shailendra Bhadauria writes about helping young people build flexible careers and contribute to India’s development.',
             sourceUrl: 'https://www.hindustantimes.com/ht-insight/governance/preparing-gen-z-for-the-viksit-bharat-mission-101788696841544.html',
             publication: 'Hindustan Times'
-          },
-          {
-            id: 'media-hans-india-higher-education',
-            type: 'news',
-            category: 'Digital Spotlight',
-            title: 'What students need from higher education today?',
-            excerpt: 'A perspective on combining academic learning with practical experience, adaptability and real-world skills.',
-            sourceUrl: 'https://assets.thehansindia.com/hans/young-hans/what-students-need-from-higher-education-today-1133104',
-            publication: 'The Hans India'
           },
           {
             id: 'media-toi-campus-isolation-wards',
@@ -183,11 +325,22 @@ export default function MediaPage() {
         type="news"
         category="Print Spotlight"
         title="In the print spotlight"
-        limit={8}
-        layout="rail"
+        limit={6}
+        layout="grid"
         imageLightbox
         searchable={false}
         fallbackItems={[
+          {
+            id: 'print-aer-asia-global-destination',
+            type: 'news',
+            category: 'Print Spotlight',
+            title: 'Can Asia Become a Global Destination for Higher Education & Research?',
+            excerpt: 'Asia Education Review Magazine · Issue: December, 2026 · Page No. 14–16',
+            alt: 'Asia Education Review Magazine December 2026 Pages 14-16: Can Asia Become a Global Destination for Higher Education & Research?',
+            cover: aerDec2026Page1,
+            pages: [aerDec2026Page1, aerDec2026Page2, aerDec2026Page3],
+            pdfUrl: `${import.meta.env.BASE_URL}media/asia-education-review-december-2026.pdf`
+          },
           {
             id: 'print-grihshobha-sapno-ko-avsar',
             type: 'news',
@@ -198,6 +351,33 @@ export default function MediaPage() {
             cover: sapnoKoAbsarClipping
           },
           {
+            id: 'print-hans-india-gen-z-personalised',
+            type: 'news',
+            category: 'Print Spotlight',
+            title: 'Why Gen Z needs personalised flexible & experience-led higher education',
+            excerpt: 'The Hans India Newspaper · Issue: 16th November, 2026 · Page No. 09',
+            alt: 'The Hans India Newspaper clipping (16 November 2026, Page 09): Why Gen Z needs personalised flexible & experience-led higher education',
+            cover: hansIndiaGenZClipping
+          },
+          {
+            id: 'print-hans-india-what-students-need',
+            type: 'news',
+            category: 'Print Spotlight',
+            title: 'What students need from higher education today?',
+            excerpt: 'The Hans India Newspaper (Young Hans) · Date: 17th October, 2026 · Page No. 09',
+            alt: 'The Hans India Newspaper Young Hans clipping (17 October 2026, Page 09): What students need from higher education today?',
+            cover: hansIndiaStudentsNeedClipping
+          },
+          {
+            id: 'print-navabharat-vyavsayik-shiksha-mp',
+            type: 'news',
+            category: 'Print Spotlight',
+            title: 'व्यावसायिक शिक्षा में मध्यप्रदेश देश में अग्रणी',
+            excerpt: 'Navabharat Newspaper · Edition: 14th October, 2026 · Page No. 12',
+            alt: 'Navabharat Newspaper clipping (14 October 2026, Page 12): व्यावसायिक शिक्षा में मध्यप्रदेश देश में अग्रणी',
+            cover: navabharatVyavsayikClipping
+          },
+          {
             id: 'print-business-guardian-universities-youth-empowerment',
             type: 'news',
             category: 'Print Spotlight',
@@ -205,15 +385,6 @@ export default function MediaPage() {
             excerpt: 'How Can Universities Become Platforms for Youth Empowerment, Entrepreneurship and Nation-Building?',
             alt: 'The Business Guardian Newspaper clipping: How Can Universities Become Platforms for Youth Empowerment, Entrepreneurship and Nation-Building?',
             cover: howCanUniversitiesClipping
-          },
-          {
-            id: 'print-navabharat-vyavsayik-shiksha-mp',
-            type: 'news',
-            category: 'Print Spotlight',
-            title: 'Navabharat Newspaper',
-            excerpt: 'व्यावसायिक शिक्षा में मध्यप्रदेश देश में अग्रणी',
-            alt: 'Navabharat Newspaper clipping: व्यावसायिक शिक्षा में मध्यप्रदेश देश में अग्रणी',
-            cover: vebsayikSikchaClipping
           }
         ]}
         emptyMessage="No newspaper clippings have been added yet. Upload print coverage under Print Spotlight in the CMS."
